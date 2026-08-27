@@ -16,7 +16,7 @@
 ## 安装依赖
 
 ```bash
-pip install requests pandas matplotlib
+pip install -r requirements.txt
 ```
 
 ## 使用方法
